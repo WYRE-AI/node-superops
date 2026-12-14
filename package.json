@@ -79,6 +79,7 @@
   "overrides": {
     "cosmiconfig": {
       "js-yaml": "^4.3.2"
-    }
+    },
+    "tar@^7.0.0": "^7.5.24"
   }
 }
