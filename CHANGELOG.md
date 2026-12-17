@@ -1,3 +1,14 @@
+## [3.1.4](https://github.com/WYRE-AI/node-superops/compare/v3.1.3...v3.1.4) (2026-12-17)
+
+
+### Bug Fixes
+
+* **deps:** bump vite to a patched version (CVE-2026-140097) ([#114](https://github.com/WYRE-AI/node-superops/issues/114)) ([22cdbac](https://github.com/WYRE-AI/node-superops/commit/22cdbacda63109a7ed340b85765ab91a5ce4118b))
+
+
+
+
+
 ## [3.1.3](https://github.com/WYRE-AI/node-superops/compare/v3.1.2...v3.1.3) (2026-10-13)
 
 
