@@ -1,3 +1,14 @@
+## [3.1.4](https://github.com/WYRE-AI/node-superops/compare/v3.1.3...v3.1.4) (2026-12-17)
+
+
+### Bug Fixes
+
+* **deps:** bump vite to a patched version (CVE-2026-140097) ([#114](https://github.com/WYRE-AI/node-superops/issues/114)) ([22cdbac](https://github.com/WYRE-AI/node-superops/commit/22cdbacda63109a7ed340b85765ab91a5ce4118b))
+
+
+
+
+
 ## [3.1.3](https://github.com/WYRE-AI/node-superops/compare/v3.1.2...v3.1.3) (2026-10-13)
 
 
@@ -163,10 +174,6 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
-
-### Security
-
-- Bump vite to 8.4.3 (via lockfile refresh) to fix CVE-2026-140097 / GHSA-p4f5-76q4-ffq7 in the dev server (WYREAI-2194).
 
 ## [0.1.0] - 2026-02-04
 
